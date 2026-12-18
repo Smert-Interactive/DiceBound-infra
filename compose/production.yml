@@ -2,7 +2,7 @@ name: dicebound-production
 
 services:
   backend:
-    image: ghcr.io/smert-interactive/dicebound-backend:sha-b264499a02d33867211dd92c5d5d2d169cc39bcf
+    image: ghcr.io/smert-interactive/dicebound-backend:sha-c4338b2a69a5a90e6159d1da2640fb7d5172a1b9
     restart: unless-stopped
 
     environment:
@@ -33,7 +33,7 @@ services:
     depends_on:
         backend:
           condition: service_healthy
-    image: ghcr.io/smert-interactive/dicebound-frontend:sha-54810f1de4f271891bc3cc59391d1bb332a2b116
+    image: ghcr.io/smert-interactive/dicebound-frontend:sha-91bab8fc8d250dba87c09e3b1f6491bb98787c54
     restart: unless-stopped
 
     ports:
